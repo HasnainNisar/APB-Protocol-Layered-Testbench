@@ -1,0 +1,37 @@
+# Current time Wed Jul 22 16:29:33 2026
+# ModelSim - Intel FPGA Edition Stack Trace
+# Program = vish
+# Id = "2020.1"
+# Version = "2020.02"
+# Date = "Feb 28 2020"
+# Platform = win32pe
+
+Exception c0000005 has occurred at address 0060501a. Traceback:
+# 0    0x0060501a: '<unknown (@0x60501a)>'
+# 1    0x006136ee: '<unknown (@0x6136ee)>'
+# 2    0x00613d48: '<unknown (@0x613d48)>'
+# 3    0x00642e40: '<unknown (@0x642e40)>'
+# 4    0x00642448: '<unknown (@0x642448)>'
+# 5    0x006425b3: '<unknown (@0x6425b3)>'
+# 6    0x006d7abc: '<unknown (@0x6d7abc)>'
+# 7    0x006026a2: '<unknown (@0x6026a2)>'
+# 8    0x005f268d: '<unknown (@0x5f268d)>'
+# 9    0x005efcf8: '<unknown (@0x5efcf8)>'
+# 10   0x0061470f: '<unknown (@0x61470f)>'
+# 11   0x00614955: '<unknown (@0x614955)>'
+# 12   0x00614b99: '<unknown (@0x614b99)>'
+# 13   0x00614f62: '<unknown (@0x614f62)>'
+# 14   0x006152fb: '<unknown (@0x6152fb)>'
+# 15   0x00643651: '<unknown (@0x643651)>'
+# 16   0x00643417: '<unknown (@0x643417)>'
+# 17   0x005b6a51: '<unknown (@0x5b6a51)>'
+# 18   0x0051c5ef: '<unknown (@0x51c5ef)>'
+# 19   0x0051c6f6: '<unknown (@0x51c6f6)>'
+# 20   0x00516da6: '<unknown (@0x516da6)>'
+# 21   0x00516c02: '<unknown (@0x516c02)>'
+# 22   0x00517b31: '<unknown (@0x517b31)>'
+# 23   0x7349acb5: '<unknown (@0x7349acb5)>'
+# 24   0x7349b072: '<unknown (@0x7349b072)>'
+StackWalk failed 0
+# End of Stack Trace
+

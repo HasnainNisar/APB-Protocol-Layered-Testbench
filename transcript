@@ -1,0 +1,119 @@
+# Load canceled
+vsim -gui work.top_tb
+# vsim -gui work.top_tb 
+# Start time: 23:23:59 on Jul 25,2026
+# Loading sv_std.std
+# Loading work.top_tb_sv_unit
+# Loading work.top_tb
+# Loading work.apb_if
+# Loading work.apb_slave
+# Compile of apb_if.sv was successful.
+# Compile of apb_slave.sv was successful.
+# Compile of apb_transaction.sv was successful.
+# Compile of apb_generator.sv was successful.
+# Compile of apb_driver.sv was successful.
+# Compile of apb_monitor.sv was successful.
+# Compile of apb_scoreboard.sv was successful.
+# Compile of apb_environment.sv was successful.
+# Compile of top_tb.sv was successful.
+# 9 compiles, 0 failed with no errors.
+add wave -r /*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: 840 G7  Hostname: DESKTOP-ARR7KNE  ProcessID: 7952
+#           Attempting to use alternate WLF file "./wlft5ehh09".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft5ehh09
+run -all
+# [GENERATOR] write=1 addr=0 wdata=f19f530 rdata=0
+# [GENERATOR] write=1 addr=4 wdata=5be49cdf rdata=0
+# [GENERATOR] write=0 addr=1 wdata=2b4e4040 rdata=0
+# [GENERATOR] write=1 addr=12 wdata=a4ff945d rdata=0
+# [GENERATOR] write=1 addr=6 wdata=737353f rdata=0
+# [GENERATOR] write=0 addr=0 wdata=2d02c425 rdata=0
+# [GENERATOR] write=1 addr=2 wdata=e47ae731 rdata=0
+# [GENERATOR] write=1 addr=11 wdata=be5a16ea rdata=0
+# [GENERATOR] write=0 addr=6 wdata=167d2855 rdata=0
+# [GENERATOR] write=1 addr=4 wdata=344c1b81 rdata=0
+# [GENERATOR] write=0 addr=2 wdata=8f660bd9 rdata=0
+# [GENERATOR] write=0 addr=12 wdata=99e0a74b rdata=0
+# [GENERATOR] write=1 addr=0 wdata=ef3eef4c rdata=0
+# [GENERATOR] write=1 addr=13 wdata=7f711b16 rdata=0
+# [GENERATOR] write=0 addr=3 wdata=c426f245 rdata=0
+# [GENERATOR] write=1 addr=6 wdata=e6513a78 rdata=0
+# [GENERATOR] write=0 addr=3 wdata=c5bbd05 rdata=0
+# [GENERATOR] write=0 addr=15 wdata=202c6b88 rdata=0
+# [GENERATOR] write=1 addr=12 wdata=d5909d0c rdata=0
+# [GENERATOR] write=1 addr=10 wdata=48dfa71c rdata=0
+# [GENERATOR] Done generating 20 transactions.
+# [MONITOR] write=1 addr=0 wdata=f19f530 rdata=0
+# [SCOREBOARD] WRITE addr=0 data=f19f530 (reference updated)
+# [DRIVER] write=1 addr=0 wdata=f19f530 rdata=0
+# [MONITOR] write=1 addr=4 wdata=5be49cdf rdata=0
+# [SCOREBOARD] WRITE addr=4 data=5be49cdf (reference updated)
+# [DRIVER] write=1 addr=4 wdata=5be49cdf rdata=0
+# [DRIVER] write=0 addr=1 wdata=2b4e4040 rdata=0
+# [MONITOR] write=0 addr=1 wdata=0 rdata=0
+# [SCOREBOARD] READ addr=1 data=0 -- PASS
+# [MONITOR] write=1 addr=12 wdata=a4ff945d rdata=0
+# [SCOREBOARD] WRITE addr=12 data=a4ff945d (reference updated)
+# [DRIVER] write=1 addr=12 wdata=a4ff945d rdata=0
+# [MONITOR] write=1 addr=6 wdata=737353f rdata=0
+# [SCOREBOARD] WRITE addr=6 data=737353f (reference updated)
+# [DRIVER] write=1 addr=6 wdata=737353f rdata=0
+# [DRIVER] write=0 addr=0 wdata=2d02c425 rdata=f19f530
+# [MONITOR] write=0 addr=0 wdata=0 rdata=f19f530
+# [SCOREBOARD] READ addr=0 data=f19f530 -- PASS
+# [MONITOR] write=1 addr=2 wdata=e47ae731 rdata=0
+# [SCOREBOARD] WRITE addr=2 data=e47ae731 (reference updated)
+# [DRIVER] write=1 addr=2 wdata=e47ae731 rdata=0
+# [MONITOR] write=1 addr=11 wdata=be5a16ea rdata=0
+# [SCOREBOARD] WRITE addr=11 data=be5a16ea (reference updated)
+# [DRIVER] write=1 addr=11 wdata=be5a16ea rdata=0
+# [DRIVER] write=0 addr=6 wdata=167d2855 rdata=737353f
+# [MONITOR] write=0 addr=6 wdata=0 rdata=737353f
+# [SCOREBOARD] READ addr=6 data=737353f -- PASS
+# [MONITOR] write=1 addr=4 wdata=344c1b81 rdata=0
+# [SCOREBOARD] WRITE addr=4 data=344c1b81 (reference updated)
+# [DRIVER] write=1 addr=4 wdata=344c1b81 rdata=0
+# [DRIVER] write=0 addr=2 wdata=8f660bd9 rdata=e47ae731
+# [MONITOR] write=0 addr=2 wdata=0 rdata=e47ae731
+# [SCOREBOARD] READ addr=2 data=e47ae731 -- PASS
+# [DRIVER] write=0 addr=12 wdata=99e0a74b rdata=a4ff945d
+# [MONITOR] write=0 addr=12 wdata=0 rdata=a4ff945d
+# [SCOREBOARD] READ addr=12 data=a4ff945d -- PASS
+# [MONITOR] write=1 addr=0 wdata=ef3eef4c rdata=0
+# [SCOREBOARD] WRITE addr=0 data=ef3eef4c (reference updated)
+# [DRIVER] write=1 addr=0 wdata=ef3eef4c rdata=0
+# [MONITOR] write=1 addr=13 wdata=7f711b16 rdata=0
+# [SCOREBOARD] WRITE addr=13 data=7f711b16 (reference updated)
+# [DRIVER] write=1 addr=13 wdata=7f711b16 rdata=0
+# [DRIVER] write=0 addr=3 wdata=c426f245 rdata=0
+# [MONITOR] write=0 addr=3 wdata=0 rdata=0
+# [SCOREBOARD] READ addr=3 data=0 -- PASS
+# [MONITOR] write=1 addr=6 wdata=e6513a78 rdata=0
+# [SCOREBOARD] WRITE addr=6 data=e6513a78 (reference updated)
+# [DRIVER] write=1 addr=6 wdata=e6513a78 rdata=0
+# [DRIVER] write=0 addr=3 wdata=c5bbd05 rdata=0
+# [MONITOR] write=0 addr=3 wdata=0 rdata=0
+# [SCOREBOARD] READ addr=3 data=0 -- PASS
+# [DRIVER] write=0 addr=15 wdata=202c6b88 rdata=0
+# [MONITOR] write=0 addr=15 wdata=0 rdata=0
+# [SCOREBOARD] READ addr=15 data=0 -- PASS
+# [MONITOR] write=1 addr=12 wdata=d5909d0c rdata=0
+# [SCOREBOARD] WRITE addr=12 data=d5909d0c (reference updated)
+# [DRIVER] write=1 addr=12 wdata=d5909d0c rdata=0
+# [MONITOR] write=1 addr=10 wdata=48dfa71c rdata=0
+# [SCOREBOARD] WRITE addr=10 data=48dfa71c (reference updated)
+# [DRIVER] write=1 addr=10 wdata=48dfa71c rdata=0
+# =====================================
+# SCOREBOARD FINAL REPORT: PASS=8  FAIL=0
+# =====================================
+# =====================================
+# SIMULATION FINISHED
+# =====================================
+# ** Note: $finish    : Z:/Inspire NED/SystemVerilog/top_tb.sv(51)
+#    Time: 1135 ps  Iteration: 1  Instance: /top_tb
+# 1
+# Break in Module top_tb at Z:/Inspire NED/SystemVerilog/top_tb.sv line 51
+# End time: 23:43:06 on Jul 25,2026, Elapsed time: 0:19:07
+# Errors: 0, Warnings: 4

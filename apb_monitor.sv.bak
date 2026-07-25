@@ -1,0 +1,48 @@
+// =============================================================================
+// apb_monitor.sv
+// Monitor
+// Passively watches the APB bus (never drives anything) and captures
+// completed transactions, sending them to the Scoreboard for checking.
+// =============================================================================
+
+`include "apb_transaction.sv"
+
+class apb_monitor;
+
+    virtual apb_if.MONITOR vif;
+    mailbox mon2scb;
+
+    function new(virtual apb_if.MONITOR vif, mailbox mon2scb);
+        this.vif     = vif;
+        this.mon2scb = mon2scb;
+    endfunction
+
+    task run();
+        apb_transaction tr;
+
+        forever begin
+            // Wait until we see the ACCESS phase (PSEL=1, PENABLE=1)
+            @(posedge vif.PCLK);
+
+            if (vif.PSEL && vif.PENABLE) begin
+                tr = new();
+
+                tr.write = vif.PWRITE;
+                tr.addr  = vif.PADDR;
+
+                if (vif.PWRITE) begin
+                    tr.wdata = vif.PWDATA;
+                end
+                else begin
+                    tr.rdata = vif.PRDATA;
+                end
+
+                tr.display("MONITOR");
+
+                // Send the captured transaction to the Scoreboard
+                mon2scb.put(tr);
+            end
+        end
+    endtask
+
+endclass
